@@ -218,7 +218,7 @@ def export_csv(self):
         massagebox.showinfo('Export CSV', f'Data berhasil diekspor ke {filename}')
 
 
-if name == 'main':
+if __name__ == 'main':
     init_db()
     root = tk.Tk()
     app = NilaiApp(root)
